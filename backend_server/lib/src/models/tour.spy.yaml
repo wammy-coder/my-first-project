@@ -1,0 +1,13 @@
+class: Tour
+
+table: tours
+
+fields:
+  title: String
+  location: String
+  description: String
+  price: double
+  imageUrl: String?
+  category: String
+  duration: String
+  available: bool

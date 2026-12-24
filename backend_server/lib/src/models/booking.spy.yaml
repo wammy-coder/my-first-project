@@ -1,0 +1,17 @@
+class: Booking
+
+table: bookings
+
+fields:
+  userId: String
+  tourId: int
+  tourTitle: String
+  location: String
+  travellerName: String
+  mobile: String
+  bookingDate: DateTime
+  quantity: int
+  totalAmount: double
+  status: String
+  paymentStatus: String
+  createdAt: DateTime

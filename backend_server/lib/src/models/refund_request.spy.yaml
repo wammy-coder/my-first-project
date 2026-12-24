@@ -1,0 +1,11 @@
+class: RefundRequest
+table: refund_requests
+fields:
+  bookingId: int
+  userId: String
+  amount: double
+  status: String
+  reason: String?
+  gatewayRefundId: String?
+  createdAt: DateTime
+  updatedAt: DateTime

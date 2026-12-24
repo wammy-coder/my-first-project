@@ -1,0 +1,10 @@
+class: Review
+table: reviews
+fields:
+  userId: String
+  tourId: int
+  tourTitle: String
+  rating: int
+  comment: String
+  status: String
+  createdAt: DateTime

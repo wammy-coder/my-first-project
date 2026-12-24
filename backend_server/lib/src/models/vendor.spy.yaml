@@ -1,0 +1,11 @@
+class: Vendor
+table: vendors
+fields:
+  name: String
+  type: String
+  contactName: String
+  phone: String
+  email: String?
+  commissionPercent: double
+  active: bool
+  createdAt: DateTime

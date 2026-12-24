@@ -1,0 +1,7 @@
+class: TourSlot
+table: tour_slots
+fields:
+  tourId: int
+  date: DateTime
+  slots: int
+  active: bool

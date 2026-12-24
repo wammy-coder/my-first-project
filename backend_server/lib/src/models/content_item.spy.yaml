@@ -1,0 +1,9 @@
+class: ContentItem
+table: content_items
+fields:
+  title: String
+  subtitle: String?
+  imageUrl: String?
+  type: String
+  active: bool
+  createdAt: DateTime

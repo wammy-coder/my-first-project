@@ -1,0 +1,7 @@
+class: PaymentOrderResponse
+fields:
+  keyId: String
+  orderId: String
+  amountPaise: int
+  currency: String
+  bookingId: int

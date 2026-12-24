@@ -1,0 +1,11 @@
+class: Notification
+
+table: notifications
+
+fields:
+  userId: String
+  title: String
+  message: String
+  type: String
+  isRead: bool
+  createdAt: DateTime

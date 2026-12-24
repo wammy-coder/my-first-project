@@ -1,0 +1,9 @@
+class: CartItem
+
+table: cart_items
+
+fields:
+  userId: String
+  tourId: int
+  quantity: int
+  createdAt: DateTime

@@ -1,0 +1,95 @@
+admin:
+  - getDashboardStats:
+  - getTotalRevenue:
+  - getMonthlyBookingCounts:
+  - getTopDestinations:
+  - getUserGrowth:
+  - getAllUsers:
+  - setUserBlocked:
+  - getUserBookings:
+  - getAllToursForAdmin:
+  - createTour:
+  - updateTour:
+  - deleteTour:
+  - getTourSlots:
+  - createTourSlot:
+  - updateTourSlot:
+  - deleteTourSlot:
+  - getAllCategories:
+  - createCategory:
+  - updateCategory:
+  - deleteCategory:
+  - getAllBookings:
+  - updateBookingStatus:
+  - createRefundRequest:
+  - getRefundRequests:
+  - updateRefundStatus:
+  - getVendors:
+  - createVendor:
+  - updateVendor:
+  - deleteVendor:
+  - getContentItems:
+  - createContentItem:
+  - updateContentItem:
+  - deleteContentItem:
+  - getReviews:
+  - moderateReview:
+  - deleteReview:
+emailIdp:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+booking:
+  - createBooking:
+  - getMyBookings:
+  - getBookingById:
+  - cancelBooking:
+cart:
+  - getCart:
+  - addToCart:
+  - updateCartQuantity:
+  - removeFromCart:
+  - clearCart:
+  - getCartTotal:
+category:
+  - getCategories:
+  - getCategoryById:
+  - addCategory:
+  - updateCategory:
+  - deleteCategory:
+  - seedCategories:
+greeting:
+  - hello:
+notification:
+  - getNotifications:
+  - getUnreadCount:
+  - markAsRead:
+  - markAllAsRead:
+payment:
+  - createPaymentOrder:
+  - verifyPayment:
+profile:
+  - getProfile:
+  - saveProfile:
+  - saveFcmToken:
+tour:
+  - getAllTours:
+  - getTourById:
+  - searchTours:
+  - getToursByCategory:
+  - addTour:
+  - updateTour:
+  - deleteTour:
+  - seedTours:
+wishlist:
+  - getWishlist:
+  - isInWishlist:
+  - addToWishlist:
+  - removeFromWishlist:

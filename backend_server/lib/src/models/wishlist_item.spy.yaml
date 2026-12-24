@@ -1,0 +1,8 @@
+class: WishlistItem
+
+table: wishlist_items
+
+fields:
+  userId: String
+  tourId: int
+  createdAt: DateTime

@@ -1,0 +1,31 @@
+name: tourvia
+description: Tourvia travel application frontend
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  serverpod_flutter: 3.4.13
+  tourvia_backend_client:
+    path: ../../tourvia_backend/tourvia_backend_client
+  serverpod_auth_idp_flutter: ^3.4.13
+  serverpod_client: 3.4.13
+  razorpay_flutter: ^1.4.6
+  firebase_core: ^4.15.0
+  firebase_messaging: ^16.7.0
+  flutter_local_notifications: ^19.5.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/tourvia_logo.png
+    - assets/categories/

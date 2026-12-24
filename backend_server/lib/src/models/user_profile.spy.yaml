@@ -1,0 +1,15 @@
+class: UserProfile
+
+table: user_profiles
+
+fields:
+  userId: String
+  fullName: String
+  email: String
+  phone: String?
+  profileImageUrl: String?
+  fcmToken: String?
+  role: String
+  blocked: bool?
+  createdAt: DateTime
+  updatedAt: DateTime

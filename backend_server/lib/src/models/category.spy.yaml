@@ -1,0 +1,9 @@
+class: Category
+
+table: categories
+
+fields:
+  name: String
+  imageUrl: String?
+  description: String?
+  active: bool

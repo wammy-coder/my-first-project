@@ -1,0 +1,24 @@
+class: PaymentTransaction
+
+table: payment_transactions
+
+fields:
+  userId: String
+  bookingId: int
+  provider: String
+  providerOrderId: String
+  providerPaymentId: String?
+  providerSignature: String?
+  amountPaise: int
+  currency: String
+  status: String
+  createdAt: DateTime
+  updatedAt: DateTime
+
+indexes:
+  payment_provider_order_idx:
+    fields: providerOrderId
+    unique: true
+
+  payment_booking_idx:
+    fields: bookingId
